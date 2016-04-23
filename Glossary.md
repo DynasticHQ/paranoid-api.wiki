@@ -1,5 +1,5 @@
 ### Minion Key
-A UUID-based token used as the secret key for minion communication with the API. It's the secret used to sign the HTTP request (via [HMAC](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code)). Each minion has it's own unique key.It should be treated securely as any other secret.This key can be revoked if communication from the minion is no longer desired.
+A UUID-based token used as the secret key for minion communication with the API. It's the secret used to sign the HTTP request (via [HMAC](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code)). Each minion has it's own unique key. It should be treated securely as any other secret.This key can be revoked if communication from the minion is no longer desired.
 
 ### Registration Key
 A UUID-based token used as the secret key for minion registration. It's the secret used to sign the HTTP request (via [HMAC](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code)). This secret is only valid for the registration request, nothing else. As registration is usually a one time process, it's not recommend to save this secret on the remote machines. It should be treated securely as any other secret.
