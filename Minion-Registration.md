@@ -1,5 +1,3 @@
-# Minion Registration
-
 ### Overview
 When a new minion is brought online, it has to register with the server first if it's missing credentials.This is accomplish through the API.
 
